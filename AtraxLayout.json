@@ -1,0 +1,275 @@
+[
+  [
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585"
+    },
+    "~\n`\n\n\n\n\n\nESC",
+    "!\n1\n\n\n\n\n\nF1",
+    "@\n2\n\n\n\n\n\nF2",
+    "#\n3\n\n\n\n\n\nF3",
+    "$\n4\n\n\n\n\n\nF4",
+    "%\n5\n\n\n\n\n\nF5",
+    "^\n6\n\n\n\n\n\nF6",
+    "&\n7\n\n\n\n\n\nF7",
+    "*\n8\n\n\n\n\n\nF8",
+    "(\n9\n\n\n\n\n\nF9",
+    ")\n0\n\n\n\n\n\nF10",
+    "_\n-\n\n\n\n\n\nF11",
+    "+\n=\n\n\n\n\n\nF12",
+    {
+      "w": 2
+    },
+    "BACKSPACE\n\n\n\n\n\n\nDEL"
+  ],
+  [
+    {
+      "w": 1.5
+    },
+    "TAB\n\n\n\n\n\n\nTAB",
+    {
+      "t": "#000000"
+    },
+    "Q",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    "W\n\n\n\n\n\n\n<i class='fa fa-home'></i>",
+    {
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "E\n\n\n\n\n\n\n<i class='fa fa-arrow-up'></i>",
+    {
+      "f2": 0
+    },
+    "R\n\n\n\n\n\n\nEND",
+    "T\n\n\n\n\n\n\nPGUP",
+    {
+      "t": "#000000"
+    },
+    "Y",
+    "U",
+    "I",
+    "O",
+    "P",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "{\n[\n\n\n\n\n\n<i class='fa fa-fast-backward'></i>",
+    "}\n]\n\n\n\n\n\n<i class='fa fa-fast-forward'></i>",
+    {
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "w": 1.5
+    },
+    "|\n\\\n\n\n\n\n\n<i class='kb kb-Multimedia-Play-Pause'></i>"
+  ],
+  [
+    {
+      "f": 3,
+      "w": 1.75
+    },
+    "CAPS\n\n\n\n\n\n\nCAPS",
+    {
+      "t": "#000000"
+    },
+    "A",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "S\n\n\n\n\n\n\n<i class='fa fa-arrow-left'></i>",
+    "D\n\n\n\n\n\n\n<i class='fa fa-arrow-down'></i>",
+    "F\n\n\n\n\n\n\n<i class='fa fa-arrow-right'></i>",
+    {
+      "f": 3
+    },
+    "G\n\n\n\n\n\n\nPGDN",
+    {
+      "t": "#000000"
+    },
+    "H",
+    "J",
+    "K",
+    "L",
+    ":\n;",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    "\"\n'\n\n\n\n\n\n<i class='kb kb-Multimedia-Mute-1'></i>",
+    {
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "w": 2.25
+    },
+    "ENTER\n\n\n\n\n\n\n<i class='fa fa-volume-up'></i>"
+  ],
+  [
+    {
+      "f": 3,
+      "w": 2.25
+    },
+    "LSHIFT\n\n\n\n\n\n\nLSHIFT",
+    {
+      "t": "#000000\n\n\n#858585\n\n\n\n#858585",
+      "f": 3
+    },
+    "Z\n\n\n<i class='fa fa-terminal'></i>\n\n\n\nF13",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "f": 3
+    },
+    "X\n\n\n\n\n\n\nF14",
+    {
+      "f": 3
+    },
+    "C\n\n\n\n\n\n\nF15",
+    {
+      "f": 3
+    },
+    "V\n\n\n\n\n\n\nF16",
+    {
+      "f": 3
+    },
+    "B\n\n\n\n\n\n\nF17",
+    {
+      "f": 3
+    },
+    "N\n\n\n\n\n\n\nF18",
+    {
+      "f": 3
+    },
+    "M\n\n\n\n\n\n\nF19",
+    {
+      "t": "#000000"
+    },
+    "<\n,",
+    ">\n.",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "f2": 0
+    },
+    "?\n/\n\n\n\n\n\n<i class='fa fa-search'></i>",
+    {
+      "fa": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "w": 2.75
+    },
+    "RSHIFT\n\n\n\n\n\n\n<i class='fa fa-volume-down'></i>"
+  ],
+  [
+    {
+      "f": 3,
+      "w": 1.25
+    },
+    "LCTRL\n\n\n\n\n\n\nLCTRL",
+    {
+      "f": 3,
+      "w": 1.25
+    },
+    "LGUI\n\n\n\n\n\n\nLGUI",
+    {
+      "f": 3,
+      "w": 1.25
+    },
+    "LALT\n\n\n\n\n\n\nLALT",
+    {
+      "t": "#000000",
+      "a": 7,
+      "w": 6.25
+    },
+    "",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "a": 4,
+      "f": 3,
+      "w": 1.25
+    },
+    "RALT\n\n\n\n\n\n\nBOOT",
+    {
+      "t": "#000000",
+      "w": 1.25
+    },
+    "RGUI",
+    {
+      "w": 1.25
+    },
+    "L1",
+    {
+      "t": "#000000\n\n\n\n\n\n\n#858585",
+      "w": 1.25
+    },
+    "RCTL\n\n\n\n\n\n\n<i class='fa fa-print'></i>"
+  ]
+]
